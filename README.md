@@ -70,7 +70,7 @@ Plataforma web para planear **visitas domiciliárias, voltas e viaturas**, com m
 </td>
 <td width="50%" valign="top">
 
-<h3 align="center">🛡️ <a href="https://github.com/sanina13/SkillsSecurity">SkillSecurity</a></h3>
+<h3 align="center">🛡️ <a href="https://github.com/sanina13/SkillSecurity">SkillSecurity</a></h3>
 <p align="center"><sub><code>Projeto pessoal · Segurança de IA</code></sub></p>
 
 Valida skills em ficheiros `skills.md` e **deteta tentativas de prompt injection** antes de chegarem a um agente de IA.
@@ -80,7 +80,7 @@ Valida skills em ficheiros `skills.md` e **deteta tentativas de prompt injection
 <img src="https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=009688" />
 <img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB" />
 </p>
-<p align="center"><a href="https://github.com/sanina13/SkillsSecurity"><img src="https://img.shields.io/badge/ver_c%C3%B3digo-%E2%86%92-00ff9c?style=flat-square&labelColor=0d1117" /></a></p>
+<p align="center"><a href="https://github.com/sanina13/SkillSecurity"><img src="https://img.shields.io/badge/ver_c%C3%B3digo-%E2%86%92-00ff9c?style=flat-square&labelColor=0d1117" /></a></p>
 
 </td>
 </tr>
