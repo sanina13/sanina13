@@ -122,9 +122,9 @@ Valida skills em ficheiros `skills.md` e **deteta tentativas de prompt injection
 
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sanina13/sanina13/output/github-snake-dark.svg?v=2" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sanina13/sanina13/output/github-snake.svg?v=2" />
-  <img alt="cobra a comer as contribuições" src="https://raw.githubusercontent.com/sanina13/sanina13/output/github-snake-dark.svg?v=2" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sanina13/sanina13/output/github-snake-dark.svg?v=3" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sanina13/sanina13/output/github-snake.svg?v=3" />
+  <img alt="cobra a comer as contribuições" src="https://raw.githubusercontent.com/sanina13/sanina13/output/github-snake-dark.svg?v=3" width="100%" />
 </picture>
 
 </div>
