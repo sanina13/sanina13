@@ -136,9 +136,9 @@ Valida skills em ficheiros `skills.md` e **deteta tentativas de prompt injection
 
 <div align="center">
 
-```bash
-tiago@beja:~$ echo "Tens um projeto, um estágio ou uma ideia maluca? Fala comigo."
-```
+<code>tiago@beja:~$ echo "Tens um projeto, um estágio ou uma ideia maluca? Fala comigo."</code>
+
+<br/>
 
 <a href="https://sanina.vercel.app/"><img src="https://img.shields.io/badge/portf%C3%B3lio-sanina.vercel.app-00ff9c?style=for-the-badge&labelColor=0d1117&logo=vercel&logoColor=00ff9c" /></a>
 <a href="https://www.linkedin.com/in/tiago-sanina"><img src="https://img.shields.io/badge/linkedin-tiago--sanina-00ff9c?style=for-the-badge&labelColor=0d1117&logo=linkedin&logoColor=00ff9c" /></a>
