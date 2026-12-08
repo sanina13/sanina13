@@ -120,12 +120,11 @@ Valida skills em ficheiros `skills.md` e **deteta tentativas de prompt injection
 
 <img src="https://streak-stats.demolab.com?user=sanina13&theme=transparent&hide_border=true&locale=pt_PT&ring=a855f7&fire=a855f7&currStreakNum=a855f7&sideNums=a855f7&currStreakLabel=a855f7&sideLabels=8b949e&dates=8b949e" width="100%" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sanina13&bg_color=0d1117&color=8b949e&line=a855f7&point=ffffff&area=true&area_color=a855f7&hide_border=true&radius=8&custom_title=commits%20nos%20%C3%BAltimos%2031%20dias" width="100%" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sanina13/sanina13/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sanina13/sanina13/output/github-snake.svg" />
-  <img alt="cobra a comer as contribuições" src="https://raw.githubusercontent.com/sanina13/sanina13/output/github-snake-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sanina13/sanina13/output/github-snake-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sanina13/sanina13/output/github-snake.svg?v=2" />
+  <img alt="cobra a comer as contribuições" src="https://raw.githubusercontent.com/sanina13/sanina13/output/github-snake-dark.svg?v=2" width="100%" />
 </picture>
 
 </div>
