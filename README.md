@@ -88,7 +88,7 @@ Mostra o que cada skill de um agente de IA pode fazer, guarda as versões que ap
 
 | | Projeto | O que é | Stack |
 |:-:|---------|---------|-------|
-| 💪 | [**RehabTrack** · React](https://github.com/sanina13/RehabTrackCRA) | Plataforma de apoio à recuperação motora, motivada pela minha experiência com Esclerose Múltipla | `React` `Supabase` |
+| 💪 | [**RehabTrack** · React](https://github.com/sanina13/RehabTrackCRA) | Plataforma de apoio à recuperação motora, que liga doentes e fisioterapeutas | `React` `Supabase` |
 | 🅰️ | [**RehabTrack** · Angular](https://github.com/sanina13/RehabTrackAngular) | A mesma ideia, reconstruída em Angular | `Angular` `Supabase` |
 | ♟️ | [**Jogo do Moinho**](https://github.com/sanina13/ProjetoLPMoinho2526) | Jogo de tabuleiro no terminal com adversário minimax em 3 níveis | `Python` |
 | ⛄ | [**Good Snowman Is Hard To Build**](https://github.com/sanina13/GoodSnowmanIsHardToBuild) | Puzzle com Undo/Redo, níveis e tabela de pontuações | `Java` `JavaFX` |
