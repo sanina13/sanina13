@@ -35,12 +35,12 @@ tiago@beja:~$ cat sobre.txt
 ```yaml
 nome:        Tiago Sanina
 papel:       Programador full-stack em formação
-curso:       Engenharia Informática @ IPBeja · 3.º ano (conclusão 2027)
+curso:       Engenharia Informática @ UPBeja · 3.º ano (conclusão 2027)
 base:        Beja, Portugal 🇵🇹
 foco:        Construir produtos que resolvem problemas reais, do backend à interface
 agora:
   - A liderar uma equipa de 4 numa plataforma para os Cuidados Paliativos da ULSBA
-  - A desenvolver o SkillSecurity, contra prompt injection em skills de IA
+  - A desenvolver o skill-label, um inventário de segurança para skills de IA
   - A aprofundar PostgreSQL/PostGIS, Docker e arquitetura de APIs
 procuro:     Estágios · colaborações · projetos open source
 ```
@@ -54,7 +54,7 @@ procuro:     Estágios · colaborações · projetos open source
 <td width="50%" valign="top">
 
 <h3 align="center">🏥 Cuidados Paliativos · ULSBA</h3>
-<p align="center"><sub><code>Projeto Integrado 2026/27 · IPBeja</code></sub></p>
+<p align="center"><sub><code>Projeto Integrado 2026/27 · UPBeja</code></sub></p>
 
 Plataforma web para planear **visitas domiciliárias, voltas e viaturas**, com mapa e registo de ocorrências. Equipa de quatro, onde **lidero e coordeno os requisitos**.
 
@@ -70,17 +70,15 @@ Plataforma web para planear **visitas domiciliárias, voltas e viaturas**, com m
 </td>
 <td width="50%" valign="top">
 
-<h3 align="center">🛡️ <a href="https://github.com/sanina13/SkillSecurity">SkillSecurity</a></h3>
+<h3 align="center">🛡️ <a href="https://github.com/sanina13/skill-label">skill-label</a></h3>
 <p align="center"><sub><code>Projeto pessoal · Segurança de IA</code></sub></p>
 
-Valida skills em ficheiros `skills.md` e **deteta tentativas de prompt injection** antes de chegarem a um agente de IA.
+Mostra o que cada skill de um agente de IA pode fazer, guarda as versões que aprovaste e **avisa quando uma muda**.
 
 <p align="center">
 <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB" />
-<img src="https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=009688" />
-<img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB" />
 </p>
-<p align="center"><a href="https://github.com/sanina13/SkillSecurity"><img src="https://img.shields.io/badge/ver_c%C3%B3digo-%E2%86%92-a855f7?style=flat-square&labelColor=0d1117" /></a></p>
+<p align="center"><a href="https://github.com/sanina13/skill-label"><img src="https://img.shields.io/badge/ver_c%C3%B3digo-%E2%86%92-a855f7?style=flat-square&labelColor=0d1117" /></a></p>
 
 </td>
 </tr>
